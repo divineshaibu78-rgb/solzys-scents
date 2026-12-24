@@ -11,7 +11,6 @@ const items:[string,string,string,number,string][]=[
 ['09','Oil perfume','More',2000,'A sweet, comforting finish in a pocket-sized ritual.'],
 ['10','Sunday Bloom','Other Available Products',7000,'A fresh floral mood for slow mornings and bright plans.'],
 ['11','Deal','Perfumes',7000,'A richer statement scent for memorable moments.'],
-['12','Little Luxuries','Accessories',8500,'A finishing touch for a considered self-care shelf.'],
 ['13','Hug (combo)','Perfumes',9700,'Romantic and graceful, with a modern edge.'],
 ['14','Storm','More',4000,'A warm skin scent made for close moments.'],
 ['15','Imperio Way','Other Available Products',5500,'Light, easy and beautifully uncomplicated.'],
@@ -23,7 +22,6 @@ const items:[string,string,string,number,string][]=[
 ['21','The Gift combo','Gift Set',8000,'A generous little collection for life’s lovely milestones.'],
 ['22','Glowing Serum','Other Available Products',5500,'A bright, playful refresh for your bag and bedside.'],
 ['23','Rose Water','More',3000,'A close-wearing scent accent with a silky feel.'],
-['24','Golden Keepsake','Accessories',9500,'A pretty extra to make your gifting feel complete.'],
 ['25','Riggs','Perfumes',4000,'A poised, distinctive pick for your signature rotation.'],
 ['26','Suger body spray','Gift Set',4000,'A charming assortment chosen to delight.']
 ];
