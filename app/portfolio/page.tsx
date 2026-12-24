@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import PortfolioGallery from '@/components/PortfolioGallery';
+export const metadata:Metadata={title:'The Collection Gallery',description:'Explore the Solzy’s Scents & More fragrance and gifting collection.'};
+export default function Portfolio(){return <div className="site-shell section-pad"><p className="eyebrow">A closer look</p><h1 className="serif text-6xl md:text-8xl mt-3">The scent <em className="text-gold">edit.</em></h1><p className="max-w-xl opacity-70 mt-6 mb-12">A gallery of lovely finds from our collection. Tap any image to take a closer look, then get in touch to ask about availability.</p><PortfolioGallery/></div>}
